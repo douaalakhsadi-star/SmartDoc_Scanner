@@ -1,0 +1,12 @@
+Sample inputs (video files)
+===========================
+
+Here are examples of the input you will have to process.
+
+The test structure will be the same, just a bit more complete.
+Files will be organized in subdirectories depending on capture conditions 
+(background, light, etc.), and will be named with the following format:
+    ${DOCUMENTTYPE}${DOCID}.avi
+Input samples (video files) are AVI container, video stream created with 
+XVID codec, no audio stream.
+

@@ -1,0 +1,1064 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ground_truth version="0.2" generated="2014-11-27T20:39:30.085351">
+  <software_used name="GT builder with inpainting" version="0.4"/>
+  <source_sample_file>background00/letter001.mp4</source_sample_file>
+  <segmentation_results>
+    <frame index="1" rejected="false">
+      <point name="bl" x="703.838" y="821.867"/>
+      <point name="tl" x="698.301" y="223.969"/>
+      <point name="tr" x="1127.11" y="225.648"/>
+      <point name="br" x="1216.89" y="799.264"/>
+    </frame>
+    <frame index="2" rejected="false">
+      <point name="bl" x="702.118" y="822.136"/>
+      <point name="tl" x="696.436" y="224.119"/>
+      <point name="tr" x="1125.88" y="226.403"/>
+      <point name="br" x="1215.78" y="800.164"/>
+    </frame>
+    <frame index="3" rejected="false">
+      <point name="bl" x="701.706" y="823.286"/>
+      <point name="tl" x="696.182" y="225.742"/>
+      <point name="tr" x="1124.9" y="227.576"/>
+      <point name="br" x="1215.36" y="801.663"/>
+    </frame>
+    <frame index="4" rejected="false">
+      <point name="bl" x="702.937" y="823.223"/>
+      <point name="tl" x="697.259" y="226.687"/>
+      <point name="tr" x="1125.5" y="229.178"/>
+      <point name="br" x="1215.8" y="801.339"/>
+    </frame>
+    <frame index="5" rejected="false">
+      <point name="bl" x="703.555" y="821.741"/>
+      <point name="tl" x="698.101" y="225.573"/>
+      <point name="tr" x="1126.22" y="228.164"/>
+      <point name="br" x="1216.56" y="800.871"/>
+    </frame>
+    <frame index="6" rejected="false">
+      <point name="bl" x="703.04" y="823.823"/>
+      <point name="tl" x="698.016" y="226.931"/>
+      <point name="tr" x="1126.09" y="229.351"/>
+      <point name="br" x="1215.12" y="802.952"/>
+    </frame>
+    <frame index="7" rejected="false">
+      <point name="bl" x="701.371" y="825.606"/>
+      <point name="tl" x="696.908" y="229.574"/>
+      <point name="tr" x="1125.05" y="231.487"/>
+      <point name="br" x="1213.99" y="804.149"/>
+    </frame>
+    <frame index="8" rejected="false">
+      <point name="bl" x="701.225" y="827.23"/>
+      <point name="tl" x="695.947" y="231.302"/>
+      <point name="tr" x="1123.42" y="232.669"/>
+      <point name="br" x="1213.64" y="805.105"/>
+    </frame>
+    <frame index="9" rejected="false">
+      <point name="bl" x="705.435" y="828.074"/>
+      <point name="tl" x="697.471" y="233.232"/>
+      <point name="tr" x="1124.7" y="233.932"/>
+      <point name="br" x="1216.58" y="804.979"/>
+    </frame>
+    <frame index="10" rejected="false">
+      <point name="bl" x="704.731" y="828.488"/>
+      <point name="tl" x="697.266" y="234.612"/>
+      <point name="tr" x="1123.96" y="234.255"/>
+      <point name="br" x="1216.28" y="804.143"/>
+    </frame>
+    <frame index="11" rejected="false">
+      <point name="bl" x="707.137" y="825.677"/>
+      <point name="tl" x="697.626" y="234.184"/>
+      <point name="tr" x="1124.11" y="233.354"/>
+      <point name="br" x="1218.01" y="800.941"/>
+    </frame>
+    <frame index="12" rejected="false">
+      <point name="bl" x="705.543" y="818.494"/>
+      <point name="tl" x="696.528" y="227.952"/>
+      <point name="tr" x="1123.48" y="225.227"/>
+      <point name="br" x="1216.23" y="792.505"/>
+    </frame>
+    <frame index="13" rejected="false">
+      <point name="bl" x="703.635" y="815.838"/>
+      <point name="tl" x="693.011" y="225.065"/>
+      <point name="tr" x="1120.54" y="221.562"/>
+      <point name="br" x="1214.22" y="788.248"/>
+    </frame>
+    <frame index="14" rejected="false">
+      <point name="bl" x="704.647" y="809.735"/>
+      <point name="tl" x="693.01" y="219.77"/>
+      <point name="tr" x="1119.68" y="215.08"/>
+      <point name="br" x="1214.11" y="781.46"/>
+    </frame>
+    <frame index="15" rejected="false">
+      <point name="bl" x="695.046" y="807.848"/>
+      <point name="tl" x="685.484" y="220.037"/>
+      <point name="tr" x="1111.71" y="215.045"/>
+      <point name="br" x="1205.09" y="779.56"/>
+    </frame>
+    <frame index="16" rejected="false">
+      <point name="bl" x="691.146" y="807.737"/>
+      <point name="tl" x="682.345" y="219.177"/>
+      <point name="tr" x="1108.62" y="214.118"/>
+      <point name="br" x="1201.27" y="779.383"/>
+    </frame>
+    <frame index="17" rejected="false">
+      <point name="bl" x="679.283" y="806.841"/>
+      <point name="tl" x="672.758" y="221.388"/>
+      <point name="tr" x="1098.01" y="216.028"/>
+      <point name="br" x="1188.82" y="778.096"/>
+    </frame>
+    <frame index="18" rejected="false">
+      <point name="bl" x="674.763" y="806.663"/>
+      <point name="tl" x="667.893" y="220.518"/>
+      <point name="tr" x="1093.25" y="215.747"/>
+      <point name="br" x="1184.69" y="777.967"/>
+    </frame>
+    <frame index="19" rejected="false">
+      <point name="bl" x="673.164" y="804.946"/>
+      <point name="tl" x="665.889" y="221.865"/>
+      <point name="tr" x="1091.08" y="216.078"/>
+      <point name="br" x="1182.64" y="775.782"/>
+    </frame>
+    <frame index="20" rejected="false">
+      <point name="bl" x="672.39" y="804.408"/>
+      <point name="tl" x="666.37" y="223.242"/>
+      <point name="tr" x="1090.79" y="216.474"/>
+      <point name="br" x="1181.54" y="775.612"/>
+    </frame>
+    <frame index="21" rejected="false">
+      <point name="bl" x="671.817" y="807.0"/>
+      <point name="tl" x="666.178" y="226.084"/>
+      <point name="tr" x="1089.93" y="218.042"/>
+      <point name="br" x="1179.91" y="776.982"/>
+    </frame>
+    <frame index="22" rejected="false">
+      <point name="bl" x="658.015" y="820.036"/>
+      <point name="tl" x="656.176" y="241.074"/>
+      <point name="tr" x="1078.37" y="230.812"/>
+      <point name="br" x="1165.57" y="787.577"/>
+    </frame>
+    <frame index="23" rejected="false">
+      <point name="bl" x="637.787" y="832.649"/>
+      <point name="tl" x="637.672" y="259.046"/>
+      <point name="tr" x="1057.96" y="247.642"/>
+      <point name="br" x="1146.2" y="797.062"/>
+    </frame>
+    <frame index="24" rejected="false">
+      <point name="bl" x="628.562" y="829.843"/>
+      <point name="tl" x="628.5" y="260.029"/>
+      <point name="tr" x="1048.11" y="247.783"/>
+      <point name="br" x="1136.9" y="793.781"/>
+    </frame>
+    <frame index="25" rejected="false">
+      <point name="bl" x="614.126" y="818.54"/>
+      <point name="tl" x="613.519" y="252.567"/>
+      <point name="tr" x="1032.86" y="239.216"/>
+      <point name="br" x="1120.54" y="782.174"/>
+    </frame>
+    <frame index="26" rejected="false">
+      <point name="bl" x="608.715" y="809.519"/>
+      <point name="tl" x="610.073" y="247.728"/>
+      <point name="tr" x="1029.92" y="233.506"/>
+      <point name="br" x="1115.65" y="773.774"/>
+    </frame>
+    <frame index="27" rejected="false">
+      <point name="bl" x="596.007" y="794.988"/>
+      <point name="tl" x="602.155" y="233.84"/>
+      <point name="tr" x="1021.76" y="220.239"/>
+      <point name="br" x="1102.24" y="759.976"/>
+    </frame>
+    <frame index="28" rejected="false">
+      <point name="bl" x="591.294" y="790.7"/>
+      <point name="tl" x="598.567" y="233.774"/>
+      <point name="tr" x="1016.28" y="220.055"/>
+      <point name="br" x="1096.32" y="756.36"/>
+    </frame>
+    <frame index="29" rejected="false">
+      <point name="bl" x="585.626" y="779.908"/>
+      <point name="tl" x="594.751" y="230.358"/>
+      <point name="tr" x="1009.89" y="216.014"/>
+      <point name="br" x="1087.41" y="745.985"/>
+    </frame>
+    <frame index="30" rejected="false">
+      <point name="bl" x="582.923" y="775.162"/>
+      <point name="tl" x="594.048" y="229.406"/>
+      <point name="tr" x="1007.37" y="214.192"/>
+      <point name="br" x="1083.06" y="740.782"/>
+    </frame>
+    <frame index="31" rejected="false">
+      <point name="bl" x="571.339" y="780.943"/>
+      <point name="tl" x="586.664" y="239.145"/>
+      <point name="tr" x="996.001" y="223.178"/>
+      <point name="br" x="1068.4" y="745.539"/>
+    </frame>
+    <frame index="32" rejected="false">
+      <point name="bl" x="565.49" y="783.317"/>
+      <point name="tl" x="583.574" y="249.298"/>
+      <point name="tr" x="989.868" y="233.608"/>
+      <point name="br" x="1060.75" y="749.349"/>
+    </frame>
+    <frame index="33" rejected="false">
+      <point name="bl" x="561.171" y="785.704"/>
+      <point name="tl" x="581.893" y="252.926"/>
+      <point name="tr" x="987.606" y="236.793"/>
+      <point name="br" x="1056.16" y="752.18"/>
+    </frame>
+    <frame index="34" rejected="false">
+      <point name="bl" x="542.144" y="801.725"/>
+      <point name="tl" x="568.593" y="271.84"/>
+      <point name="tr" x="972.014" y="257.531"/>
+      <point name="br" x="1037.79" y="768.998"/>
+    </frame>
+    <frame index="35" rejected="false">
+      <point name="bl" x="537.221" y="803.416"/>
+      <point name="tl" x="565.269" y="276.346"/>
+      <point name="tr" x="968.76" y="262.296"/>
+      <point name="br" x="1033.06" y="771.439"/>
+    </frame>
+    <frame index="36" rejected="false">
+      <point name="bl" x="529.785" y="804.615"/>
+      <point name="tl" x="560.614" y="280.052"/>
+      <point name="tr" x="962.621" y="268.831"/>
+      <point name="br" x="1024.86" y="775.337"/>
+    </frame>
+    <frame index="37" rejected="false">
+      <point name="bl" x="533.628" y="802.799"/>
+      <point name="tl" x="562.774" y="281.693"/>
+      <point name="tr" x="963.919" y="271.34"/>
+      <point name="br" x="1026.96" y="775.018"/>
+    </frame>
+    <frame index="38" rejected="false">
+      <point name="bl" x="543.259" y="799.038"/>
+      <point name="tl" x="572.477" y="280.45"/>
+      <point name="tr" x="972.19" y="270.936"/>
+      <point name="br" x="1034.45" y="773.143"/>
+    </frame>
+    <frame index="39" rejected="false">
+      <point name="bl" x="553.733" y="798.036"/>
+      <point name="tl" x="588.023" y="283.306"/>
+      <point name="tr" x="985.396" y="273.756"/>
+      <point name="br" x="1044.05" y="773.703"/>
+    </frame>
+    <frame index="40" rejected="false">
+      <point name="bl" x="557.346" y="798.386"/>
+      <point name="tl" x="590.181" y="285.971"/>
+      <point name="tr" x="986.297" y="277.226"/>
+      <point name="br" x="1046.16" y="774.403"/>
+    </frame>
+    <frame index="41" rejected="false">
+      <point name="bl" x="567.706" y="791.794"/>
+      <point name="tl" x="597.613" y="282.173"/>
+      <point name="tr" x="992.89" y="271.762"/>
+      <point name="br" x="1055.59" y="765.659"/>
+    </frame>
+    <frame index="42" rejected="false">
+      <point name="bl" x="568.916" y="793.695"/>
+      <point name="tl" x="596.17" y="282.308"/>
+      <point name="tr" x="991.388" y="271.11"/>
+      <point name="br" x="1056.95" y="765.752"/>
+    </frame>
+    <frame index="43" rejected="false">
+      <point name="bl" x="580.704" y="795.065"/>
+      <point name="tl" x="599.685" y="285.594"/>
+      <point name="tr" x="994.329" y="271.293"/>
+      <point name="br" x="1067.38" y="762.676"/>
+    </frame>
+    <frame index="44" rejected="false">
+      <point name="bl" x="585.476" y="798.574"/>
+      <point name="tl" x="601.278" y="287.656"/>
+      <point name="tr" x="995.214" y="271.902"/>
+      <point name="br" x="1071.08" y="763.31"/>
+    </frame>
+    <frame index="45" rejected="false">
+      <point name="bl" x="588.998" y="809.884"/>
+      <point name="tl" x="596.016" y="300.297"/>
+      <point name="tr" x="989.656" y="279.636"/>
+      <point name="br" x="1075.49" y="766.604"/>
+    </frame>
+    <frame index="46" rejected="false">
+      <point name="bl" x="591.458" y="806.85"/>
+      <point name="tl" x="592.334" y="297.942"/>
+      <point name="tr" x="987.318" y="274.728"/>
+      <point name="br" x="1078.81" y="760.645"/>
+    </frame>
+    <frame index="47" rejected="false">
+      <point name="bl" x="606.499" y="811.967"/>
+      <point name="tl" x="591.455" y="298.199"/>
+      <point name="tr" x="986.051" y="268.574"/>
+      <point name="br" x="1091.24" y="755.774"/>
+    </frame>
+    <frame index="48" rejected="false">
+      <point name="bl" x="611.98" y="814.672"/>
+      <point name="tl" x="590.596" y="303.271"/>
+      <point name="tr" x="984.79" y="271.329"/>
+      <point name="br" x="1096.55" y="755.142"/>
+    </frame>
+    <frame index="49" rejected="false">
+      <point name="bl" x="635.927" y="800.968"/>
+      <point name="tl" x="600.443" y="289.336"/>
+      <point name="tr" x="995.769" y="252.59"/>
+      <point name="br" x="1118.34" y="736.197"/>
+    </frame>
+    <frame index="50" rejected="false">
+      <point name="bl" x="649.415" y="803.199"/>
+      <point name="tl" x="608.185" y="290.93"/>
+      <point name="tr" x="1001.22" y="251.62"/>
+      <point name="br" x="1129.34" y="734.812"/>
+    </frame>
+    <frame index="51" rejected="false">
+      <point name="bl" x="673.193" y="797.568"/>
+      <point name="tl" x="621.102" y="288.708"/>
+      <point name="tr" x="1013.74" y="244.559"/>
+      <point name="br" x="1151.83" y="723.958"/>
+    </frame>
+    <frame index="52" rejected="false">
+      <point name="bl" x="684.505" y="795.337"/>
+      <point name="tl" x="628.044" y="285.747"/>
+      <point name="tr" x="1020.96" y="239.495"/>
+      <point name="br" x="1162.34" y="718.84"/>
+    </frame>
+    <frame index="53" rejected="false">
+      <point name="bl" x="692.485" y="798.044"/>
+      <point name="tl" x="626.958" y="288.04"/>
+      <point name="tr" x="1020.65" y="237.239"/>
+      <point name="br" x="1171.05" y="714.604"/>
+    </frame>
+    <frame index="54" rejected="false">
+      <point name="bl" x="696.313" y="796.905"/>
+      <point name="tl" x="624.971" y="285.959"/>
+      <point name="tr" x="1018.16" y="233.145"/>
+      <point name="br" x="1173.85" y="710.996"/>
+    </frame>
+    <frame index="55" rejected="false">
+      <point name="bl" x="703.821" y="803.87"/>
+      <point name="tl" x="623.01" y="290.045"/>
+      <point name="tr" x="1016.9" y="233.646"/>
+      <point name="br" x="1181.05" y="712.12"/>
+    </frame>
+    <frame index="56" rejected="false">
+      <point name="bl" x="706.372" y="805.357"/>
+      <point name="tl" x="621.808" y="292.737"/>
+      <point name="tr" x="1016.03" y="235.099"/>
+      <point name="br" x="1183.37" y="711.992"/>
+    </frame>
+    <frame index="57" rejected="false">
+      <point name="bl" x="715.717" y="810.943"/>
+      <point name="tl" x="622.655" y="294.358"/>
+      <point name="tr" x="1017.04" y="234.895"/>
+      <point name="br" x="1191.33" y="713.57"/>
+    </frame>
+    <frame index="58" rejected="false">
+      <point name="bl" x="718.758" y="817.942"/>
+      <point name="tl" x="623.826" y="301.879"/>
+      <point name="tr" x="1017.0" y="241.896"/>
+      <point name="br" x="1193.78" y="718.944"/>
+    </frame>
+    <frame index="59" rejected="false">
+      <point name="bl" x="724.994" y="822.722"/>
+      <point name="tl" x="623.177" y="307.539"/>
+      <point name="tr" x="1015.94" y="246.254"/>
+      <point name="br" x="1198.72" y="721.102"/>
+    </frame>
+    <frame index="60" rejected="false">
+      <point name="bl" x="730.771" y="824.613"/>
+      <point name="tl" x="626.416" y="310.301"/>
+      <point name="tr" x="1017.67" y="248.454"/>
+      <point name="br" x="1202.52" y="722.441"/>
+    </frame>
+    <frame index="61" rejected="false">
+      <point name="bl" x="741.198" y="822.838"/>
+      <point name="tl" x="632.186" y="311.541"/>
+      <point name="tr" x="1022.03" y="249.262"/>
+      <point name="br" x="1211.03" y="718.846"/>
+    </frame>
+    <frame index="62" rejected="false">
+      <point name="bl" x="747.978" y="818.8"/>
+      <point name="tl" x="634.933" y="307.536"/>
+      <point name="tr" x="1024.89" y="243.947"/>
+      <point name="br" x="1217.21" y="714.064"/>
+    </frame>
+    <frame index="63" rejected="false">
+      <point name="bl" x="759.141" y="815.107"/>
+      <point name="tl" x="643.352" y="304.297"/>
+      <point name="tr" x="1032.46" y="239.433"/>
+      <point name="br" x="1226.96" y="708.672"/>
+    </frame>
+    <frame index="64" rejected="false">
+      <point name="bl" x="762.729" y="812.019"/>
+      <point name="tl" x="644.07" y="301.443"/>
+      <point name="tr" x="1033.58" y="236.466"/>
+      <point name="br" x="1229.88" y="705.18"/>
+    </frame>
+    <frame index="65" rejected="false">
+      <point name="bl" x="776.962" y="807.991"/>
+      <point name="tl" x="654.474" y="298.087"/>
+      <point name="tr" x="1042.8" y="231.336"/>
+      <point name="br" x="1242.83" y="700.268"/>
+    </frame>
+    <frame index="66" rejected="false">
+      <point name="bl" x="780.863" y="806.809"/>
+      <point name="tl" x="657.687" y="297.13"/>
+      <point name="tr" x="1046.0" y="230.316"/>
+      <point name="br" x="1246.11" y="698.653"/>
+    </frame>
+    <frame index="67" rejected="false">
+      <point name="bl" x="787.096" y="805.08"/>
+      <point name="tl" x="661.96" y="296.911"/>
+      <point name="tr" x="1049.46" y="230.198"/>
+      <point name="br" x="1251.03" y="697.078"/>
+    </frame>
+    <frame index="68" rejected="false">
+      <point name="bl" x="788.558" y="802.941"/>
+      <point name="tl" x="664.686" y="294.863"/>
+      <point name="tr" x="1051.79" y="228.808"/>
+      <point name="br" x="1252.37" y="695.075"/>
+    </frame>
+    <frame index="69" rejected="false">
+      <point name="bl" x="785.913" y="810.765"/>
+      <point name="tl" x="661.552" y="301.928"/>
+      <point name="tr" x="1047.35" y="235.845"/>
+      <point name="br" x="1248.42" y="702.809"/>
+    </frame>
+    <frame index="70" rejected="false">
+      <point name="bl" x="786.662" y="811.195"/>
+      <point name="tl" x="661.705" y="304.625"/>
+      <point name="tr" x="1047.44" y="238.68"/>
+      <point name="br" x="1248.61" y="703.477"/>
+    </frame>
+    <frame index="71" rejected="false">
+      <point name="bl" x="785.743" y="810.54"/>
+      <point name="tl" x="660.737" y="304.605"/>
+      <point name="tr" x="1046.5" y="239.342"/>
+      <point name="br" x="1247.66" y="703.518"/>
+    </frame>
+    <frame index="72" rejected="false">
+      <point name="bl" x="785.346" y="810.66"/>
+      <point name="tl" x="660.603" y="305.583"/>
+      <point name="tr" x="1045.19" y="240.962"/>
+      <point name="br" x="1245.43" y="703.888"/>
+    </frame>
+    <frame index="73" rejected="false">
+      <point name="bl" x="784.638" y="811.019"/>
+      <point name="tl" x="661.262" y="307.321"/>
+      <point name="tr" x="1045.41" y="243.499"/>
+      <point name="br" x="1244.67" y="704.983"/>
+    </frame>
+    <frame index="74" rejected="false">
+      <point name="bl" x="782.592" y="809.348"/>
+      <point name="tl" x="660.041" y="306.284"/>
+      <point name="tr" x="1043.65" y="243.153"/>
+      <point name="br" x="1242.04" y="704.004"/>
+    </frame>
+    <frame index="75" rejected="false">
+      <point name="bl" x="786.442" y="811.377"/>
+      <point name="tl" x="663.785" y="309.268"/>
+      <point name="tr" x="1045.97" y="246.895"/>
+      <point name="br" x="1244.23" y="707.725"/>
+    </frame>
+    <frame index="76" rejected="false">
+      <point name="bl" x="787.757" y="810.852"/>
+      <point name="tl" x="666.454" y="310.875"/>
+      <point name="tr" x="1048.2" y="249.361"/>
+      <point name="br" x="1245.48" y="708.007"/>
+    </frame>
+    <frame index="77" rejected="false">
+      <point name="bl" x="787.457" y="808.85"/>
+      <point name="tl" x="666.441" y="309.085"/>
+      <point name="tr" x="1048.68" y="248.221"/>
+      <point name="br" x="1245.48" y="707.655"/>
+    </frame>
+    <frame index="78" rejected="false">
+      <point name="bl" x="789.23" y="808.042"/>
+      <point name="tl" x="669.841" y="308.899"/>
+      <point name="tr" x="1050.39" y="248.799"/>
+      <point name="br" x="1245.95" y="707.497"/>
+    </frame>
+    <frame index="79" rejected="false">
+      <point name="bl" x="789.293" y="807.002"/>
+      <point name="tl" x="672.313" y="308.912"/>
+      <point name="tr" x="1052.41" y="250.191"/>
+      <point name="br" x="1245.62" y="708.307"/>
+    </frame>
+    <frame index="80" rejected="false">
+      <point name="bl" x="788.352" y="805.857"/>
+      <point name="tl" x="672.266" y="308.951"/>
+      <point name="tr" x="1052.99" y="250.919"/>
+      <point name="br" x="1244.96" y="708.427"/>
+    </frame>
+    <frame index="81" rejected="false">
+      <point name="bl" x="786.467" y="804.313"/>
+      <point name="tl" x="671.933" y="307.169"/>
+      <point name="tr" x="1052.19" y="250.384"/>
+      <point name="br" x="1242.54" y="708.129"/>
+    </frame>
+    <frame index="82" rejected="false">
+      <point name="bl" x="785.253" y="805.677"/>
+      <point name="tl" x="672.368" y="308.189"/>
+      <point name="tr" x="1051.48" y="252.109"/>
+      <point name="br" x="1240.75" y="710.54"/>
+    </frame>
+    <frame index="83" rejected="false">
+      <point name="bl" x="783.365" y="807.771"/>
+      <point name="tl" x="674.66" y="314.13"/>
+      <point name="tr" x="1053.46" y="260.804"/>
+      <point name="br" x="1237.6" y="716.079"/>
+    </frame>
+    <frame index="84" rejected="false">
+      <point name="bl" x="781.689" y="803.756"/>
+      <point name="tl" x="675.262" y="309.547"/>
+      <point name="tr" x="1054.23" y="258.085"/>
+      <point name="br" x="1236.15" y="714.405"/>
+    </frame>
+    <frame index="85" rejected="false">
+      <point name="bl" x="778.507" y="806.389"/>
+      <point name="tl" x="677.73" y="313.332"/>
+      <point name="tr" x="1055.1" y="263.468"/>
+      <point name="br" x="1232.78" y="720.282"/>
+    </frame>
+    <frame index="86" rejected="false">
+      <point name="bl" x="772.965" y="802.259"/>
+      <point name="tl" x="676.18" y="308.818"/>
+      <point name="tr" x="1054.09" y="262.062"/>
+      <point name="br" x="1227.93" y="718.803"/>
+    </frame>
+    <frame index="87" rejected="false">
+      <point name="bl" x="768.251" y="800.557"/>
+      <point name="tl" x="672.968" y="305.284"/>
+      <point name="tr" x="1051.56" y="259.019"/>
+      <point name="br" x="1224.05" y="718.058"/>
+    </frame>
+    <frame index="88" rejected="false">
+      <point name="bl" x="757.51" y="806.345"/>
+      <point name="tl" x="667.164" y="311.464"/>
+      <point name="tr" x="1046.26" y="267.139"/>
+      <point name="br" x="1214.19" y="725.781"/>
+    </frame>
+    <frame index="89" rejected="false">
+      <point name="bl" x="751.6" y="801.893"/>
+      <point name="tl" x="663.747" y="306.643"/>
+      <point name="tr" x="1043.18" y="264.262"/>
+      <point name="br" x="1209.42" y="723.158"/>
+    </frame>
+    <frame index="90" rejected="false">
+      <point name="bl" x="742.545" y="803.354"/>
+      <point name="tl" x="659.918" y="303.78"/>
+      <point name="tr" x="1040.36" y="262.923"/>
+      <point name="br" x="1201.54" y="726.626"/>
+    </frame>
+    <frame index="91" rejected="false">
+      <point name="bl" x="732.965" y="804.503"/>
+      <point name="tl" x="654.139" y="304.576"/>
+      <point name="tr" x="1034.97" y="264.529"/>
+      <point name="br" x="1194.29" y="728.764"/>
+    </frame>
+    <frame index="92" rejected="false">
+      <point name="bl" x="723.003" y="801.918"/>
+      <point name="tl" x="647.19" y="299.834"/>
+      <point name="tr" x="1031.3" y="261.923"/>
+      <point name="br" x="1186.35" y="729.132"/>
+    </frame>
+    <frame index="93" rejected="false">
+      <point name="bl" x="717.977" y="806.895"/>
+      <point name="tl" x="647.226" y="301.563"/>
+      <point name="tr" x="1032.26" y="265.434"/>
+      <point name="br" x="1183.57" y="737.126"/>
+    </frame>
+    <frame index="94" rejected="false">
+      <point name="bl" x="719.359" y="802.561"/>
+      <point name="tl" x="651.52" y="298.551"/>
+      <point name="tr" x="1036.49" y="263.229"/>
+      <point name="br" x="1184.98" y="735.516"/>
+    </frame>
+    <frame index="95" rejected="false">
+      <point name="bl" x="717.263" y="794.077"/>
+      <point name="tl" x="658.185" y="285.776"/>
+      <point name="tr" x="1046.17" y="252.702"/>
+      <point name="br" x="1186.94" y="731.14"/>
+    </frame>
+    <frame index="96" rejected="false">
+      <point name="bl" x="714.301" y="792.232"/>
+      <point name="tl" x="660.316" y="283.168"/>
+      <point name="tr" x="1049.29" y="251.994"/>
+      <point name="br" x="1185.65" y="732.094"/>
+    </frame>
+    <frame index="97" rejected="false">
+      <point name="bl" x="705.966" y="792.963"/>
+      <point name="tl" x="664.126" y="279.614"/>
+      <point name="tr" x="1055.04" y="252.659"/>
+      <point name="br" x="1180.49" y="739.806"/>
+    </frame>
+    <frame index="98" rejected="false">
+      <point name="bl" x="699.402" y="798.239"/>
+      <point name="tl" x="664.819" y="282.31"/>
+      <point name="tr" x="1056.87" y="257.81"/>
+      <point name="br" x="1176.33" y="748.809"/>
+    </frame>
+    <frame index="99" rejected="false">
+      <point name="bl" x="686.021" y="804.666"/>
+      <point name="tl" x="664.362" y="287.094"/>
+      <point name="tr" x="1057.39" y="269.129"/>
+      <point name="br" x="1166.77" y="764.237"/>
+    </frame>
+    <frame index="100" rejected="false">
+      <point name="bl" x="683.445" y="803.107"/>
+      <point name="tl" x="668.199" y="285.681"/>
+      <point name="tr" x="1062.15" y="270.915"/>
+      <point name="br" x="1165.1" y="767.872"/>
+    </frame>
+    <frame index="101" rejected="false">
+      <point name="bl" x="673.917" y="811.198"/>
+      <point name="tl" x="674.985" y="289.984"/>
+      <point name="tr" x="1069.29" y="280.168"/>
+      <point name="br" x="1157.24" y="784.101"/>
+    </frame>
+    <frame index="102" rejected="false">
+      <point name="bl" x="665.496" y="815.018"/>
+      <point name="tl" x="673.728" y="295.073"/>
+      <point name="tr" x="1068.65" y="288.629"/>
+      <point name="br" x="1150.48" y="792.149"/>
+    </frame>
+    <frame index="103" rejected="false">
+      <point name="bl" x="662.211" y="806.888"/>
+      <point name="tl" x="678.957" y="288.579"/>
+      <point name="tr" x="1074.12" y="286.773"/>
+      <point name="br" x="1147.3" y="792.118"/>
+    </frame>
+    <frame index="104" rejected="false">
+      <point name="bl" x="662.262" y="806.164"/>
+      <point name="tl" x="685.446" y="289.307"/>
+      <point name="tr" x="1079.12" y="289.041"/>
+      <point name="br" x="1146.65" y="794.212"/>
+    </frame>
+    <frame index="105" rejected="false">
+      <point name="bl" x="662.845" y="794.555"/>
+      <point name="tl" x="694.608" y="282.522"/>
+      <point name="tr" x="1088.36" y="286.346"/>
+      <point name="br" x="1145.4" y="790.51"/>
+    </frame>
+    <frame index="106" rejected="false">
+      <point name="bl" x="662.881" y="787.22"/>
+      <point name="tl" x="701.916" y="276.355"/>
+      <point name="tr" x="1094.18" y="282.355"/>
+      <point name="br" x="1144.85" y="787.092"/>
+    </frame>
+    <frame index="107" rejected="false">
+      <point name="bl" x="653.588" y="780.237"/>
+      <point name="tl" x="702.9" y="271.924"/>
+      <point name="tr" x="1095.09" y="281.748"/>
+      <point name="br" x="1133.51" y="785.822"/>
+    </frame>
+    <frame index="108" rejected="false">
+      <point name="bl" x="647.299" y="773.157"/>
+      <point name="tl" x="701.048" y="265.049"/>
+      <point name="tr" x="1093.0" y="276.848"/>
+      <point name="br" x="1127.49" y="781.124"/>
+    </frame>
+    <frame index="109" rejected="false">
+      <point name="bl" x="638.537" y="764.307"/>
+      <point name="tl" x="699.639" y="256.6"/>
+      <point name="tr" x="1091.99" y="271.553"/>
+      <point name="br" x="1118.51" y="777.048"/>
+    </frame>
+    <frame index="110" rejected="false">
+      <point name="bl" x="633.13" y="762.102"/>
+      <point name="tl" x="697.919" y="253.85"/>
+      <point name="tr" x="1089.97" y="270.718"/>
+      <point name="br" x="1113.31" y="777.152"/>
+    </frame>
+    <frame index="111" rejected="false">
+      <point name="bl" x="629.406" y="758.998"/>
+      <point name="tl" x="696.495" y="251.835"/>
+      <point name="tr" x="1088.7" y="270.071"/>
+      <point name="br" x="1109.82" y="775.917"/>
+    </frame>
+    <frame index="112" rejected="false">
+      <point name="bl" x="622.926" y="752.756"/>
+      <point name="tl" x="696.325" y="247.033"/>
+      <point name="tr" x="1088.94" y="267.896"/>
+      <point name="br" x="1103.48" y="773.383"/>
+    </frame>
+    <frame index="113" rejected="false">
+      <point name="bl" x="620.429" y="750.141"/>
+      <point name="tl" x="695.926" y="244.165"/>
+      <point name="tr" x="1088.17" y="266.309"/>
+      <point name="br" x="1101.0" y="771.977"/>
+    </frame>
+    <frame index="114" rejected="false">
+      <point name="bl" x="619.876" y="744.479"/>
+      <point name="tl" x="697.444" y="240.193"/>
+      <point name="tr" x="1089.67" y="263.7"/>
+      <point name="br" x="1099.73" y="768.8"/>
+    </frame>
+    <frame index="115" rejected="false">
+      <point name="bl" x="621.67" y="742.082"/>
+      <point name="tl" x="701.794" y="239.002"/>
+      <point name="tr" x="1092.93" y="263.286"/>
+      <point name="br" x="1100.52" y="767.623"/>
+    </frame>
+    <frame index="116" rejected="false">
+      <point name="bl" x="620.221" y="742.443"/>
+      <point name="tl" x="700.662" y="239.954"/>
+      <point name="tr" x="1091.71" y="264.277"/>
+      <point name="br" x="1098.66" y="768.564"/>
+    </frame>
+    <frame index="117" rejected="false">
+      <point name="bl" x="621.199" y="737.609"/>
+      <point name="tl" x="701.696" y="235.181"/>
+      <point name="tr" x="1092.81" y="260.052"/>
+      <point name="br" x="1099.09" y="763.923"/>
+    </frame>
+    <frame index="118" rejected="false">
+      <point name="bl" x="622.273" y="738.448"/>
+      <point name="tl" x="701.902" y="236.19"/>
+      <point name="tr" x="1093.02" y="261.041"/>
+      <point name="br" x="1100.03" y="764.289"/>
+    </frame>
+    <frame index="119" rejected="false">
+      <point name="bl" x="621.781" y="734.805"/>
+      <point name="tl" x="701.754" y="234.759"/>
+      <point name="tr" x="1092.77" y="259.158"/>
+      <point name="br" x="1099.15" y="760.738"/>
+    </frame>
+    <frame index="120" rejected="false">
+      <point name="bl" x="626.495" y="730.399"/>
+      <point name="tl" x="703.352" y="229.021"/>
+      <point name="tr" x="1094.19" y="253.28"/>
+      <point name="br" x="1103.52" y="755.716"/>
+    </frame>
+    <frame index="121" rejected="false">
+      <point name="bl" x="633.211" y="726.447"/>
+      <point name="tl" x="707.015" y="225.785"/>
+      <point name="tr" x="1098.28" y="248.108"/>
+      <point name="br" x="1110.04" y="748.982"/>
+    </frame>
+    <frame index="122" rejected="false">
+      <point name="bl" x="638.004" y="721.118"/>
+      <point name="tl" x="708.52" y="220.717"/>
+      <point name="tr" x="1099.4" y="241.73"/>
+      <point name="br" x="1113.58" y="742.469"/>
+    </frame>
+    <frame index="123" rejected="false">
+      <point name="bl" x="644.317" y="714.531"/>
+      <point name="tl" x="709.738" y="213.321"/>
+      <point name="tr" x="1102.12" y="233.327"/>
+      <point name="br" x="1119.24" y="733.868"/>
+    </frame>
+    <frame index="124" rejected="false">
+      <point name="bl" x="662.803" y="703.835"/>
+      <point name="tl" x="720.029" y="201.993"/>
+      <point name="tr" x="1111.47" y="217.458"/>
+      <point name="br" x="1135.59" y="718.75"/>
+    </frame>
+    <frame index="125" rejected="false">
+      <point name="bl" x="671.062" y="700.705"/>
+      <point name="tl" x="725.548" y="198.092"/>
+      <point name="tr" x="1116.78" y="211.462"/>
+      <point name="br" x="1142.55" y="712.726"/>
+    </frame>
+    <frame index="126" rejected="false">
+      <point name="bl" x="673.803" y="702.453"/>
+      <point name="tl" x="721.22" y="193.962"/>
+      <point name="tr" x="1113.92" y="202.801"/>
+      <point name="br" x="1145.41" y="707.747"/>
+    </frame>
+    <frame index="127" rejected="false">
+      <point name="bl" x="673.826" y="707.093"/>
+      <point name="tl" x="715.391" y="196.339"/>
+      <point name="tr" x="1108.24" y="202.948"/>
+      <point name="br" x="1144.49" y="709.359"/>
+    </frame>
+    <frame index="128" rejected="false">
+      <point name="bl" x="686.395" y="717.299"/>
+      <point name="tl" x="714.84" y="205.934"/>
+      <point name="tr" x="1107.16" y="206.638"/>
+      <point name="br" x="1154.98" y="712.4"/>
+    </frame>
+    <frame index="129" rejected="false">
+      <point name="bl" x="693.605" y="723.843"/>
+      <point name="tl" x="717.508" y="211.095"/>
+      <point name="tr" x="1108.16" y="208.998"/>
+      <point name="br" x="1158.98" y="715.371"/>
+    </frame>
+    <frame index="130" rejected="false">
+      <point name="bl" x="703.026" y="744.225"/>
+      <point name="tl" x="718.068" y="229.914"/>
+      <point name="tr" x="1106.89" y="223.783"/>
+      <point name="br" x="1165.7" y="729.825"/>
+    </frame>
+    <frame index="131" rejected="false">
+      <point name="bl" x="707.017" y="750.95"/>
+      <point name="tl" x="716.818" y="238.951"/>
+      <point name="tr" x="1103.46" y="230.538"/>
+      <point name="br" x="1167.74" y="733.157"/>
+    </frame>
+    <frame index="132" rejected="false">
+      <point name="bl" x="714.311" y="762.397"/>
+      <point name="tl" x="716.202" y="248.861"/>
+      <point name="tr" x="1101.06" y="236.363"/>
+      <point name="br" x="1171.93" y="738.716"/>
+    </frame>
+    <frame index="133" rejected="false">
+      <point name="bl" x="716.942" y="774.43"/>
+      <point name="tl" x="713.276" y="260.911"/>
+      <point name="tr" x="1097.64" y="246.326"/>
+      <point name="br" x="1172.51" y="747.953"/>
+    </frame>
+    <frame index="134" rejected="false">
+      <point name="bl" x="725.668" y="786.178"/>
+      <point name="tl" x="715.857" y="277.647"/>
+      <point name="tr" x="1096.15" y="258.699"/>
+      <point name="br" x="1178.81" y="753.876"/>
+    </frame>
+    <frame index="135" rejected="false">
+      <point name="bl" x="727.935" y="792.445"/>
+      <point name="tl" x="713.692" y="281.84"/>
+      <point name="tr" x="1093.12" y="260.703"/>
+      <point name="br" x="1179.43" y="756.588"/>
+    </frame>
+    <frame index="136" rejected="false">
+      <point name="bl" x="732.553" y="803.098"/>
+      <point name="tl" x="709.351" y="296.454"/>
+      <point name="tr" x="1087.55" y="270.482"/>
+      <point name="br" x="1181.98" y="760.554"/>
+    </frame>
+    <frame index="137" rejected="false">
+      <point name="bl" x="732.966" y="797.489"/>
+      <point name="tl" x="706.835" y="291.946"/>
+      <point name="tr" x="1084.74" y="264.202"/>
+      <point name="br" x="1182.16" y="753.131"/>
+    </frame>
+    <frame index="138" rejected="false">
+      <point name="bl" x="733.921" y="802.46"/>
+      <point name="tl" x="699.607" y="293.448"/>
+      <point name="tr" x="1077.06" y="261.924"/>
+      <point name="br" x="1180.65" y="751.744"/>
+    </frame>
+    <frame index="139" rejected="false">
+      <point name="bl" x="730.401" y="803.505"/>
+      <point name="tl" x="692.371" y="295.999"/>
+      <point name="tr" x="1069.58" y="262.607"/>
+      <point name="br" x="1176.22" y="750.061"/>
+    </frame>
+    <frame index="140" rejected="false">
+      <point name="bl" x="728.947" y="799.675"/>
+      <point name="tl" x="683.797" y="291.885"/>
+      <point name="tr" x="1060.43" y="255.092"/>
+      <point name="br" x="1172.55" y="741.636"/>
+    </frame>
+    <frame index="141" rejected="false">
+      <point name="bl" x="728.55" y="800.599"/>
+      <point name="tl" x="680.346" y="292.683"/>
+      <point name="tr" x="1056.22" y="254.572"/>
+      <point name="br" x="1171.15" y="740.279"/>
+    </frame>
+    <frame index="142" rejected="false">
+      <point name="bl" x="724.932" y="803.915"/>
+      <point name="tl" x="671.351" y="297.059"/>
+      <point name="tr" x="1046.31" y="256.45"/>
+      <point name="br" x="1166.29" y="739.656"/>
+    </frame>
+    <frame index="143" rejected="false">
+      <point name="bl" x="723.823" y="805.072"/>
+      <point name="tl" x="667.202" y="298.217"/>
+      <point name="tr" x="1042.66" y="256.754"/>
+      <point name="br" x="1164.4" y="738.769"/>
+    </frame>
+    <frame index="144" rejected="false">
+      <point name="bl" x="723.066" y="803.946"/>
+      <point name="tl" x="661.147" y="298.59"/>
+      <point name="tr" x="1035.64" y="255.332"/>
+      <point name="br" x="1162.44" y="734.87"/>
+    </frame>
+    <frame index="145" rejected="false">
+      <point name="bl" x="724.445" y="799.802"/>
+      <point name="tl" x="660.432" y="295.227"/>
+      <point name="tr" x="1034.65" y="250.833"/>
+      <point name="br" x="1163.71" y="730.012"/>
+    </frame>
+    <frame index="146" rejected="false">
+      <point name="bl" x="730.311" y="798.737"/>
+      <point name="tl" x="663.293" y="292.586"/>
+      <point name="tr" x="1038.53" y="246.606"/>
+      <point name="br" x="1169.51" y="726.623"/>
+    </frame>
+    <frame index="147" rejected="false">
+      <point name="bl" x="729.747" y="796.942"/>
+      <point name="tl" x="661.42" y="291.06"/>
+      <point name="tr" x="1036.1" y="244.619"/>
+      <point name="br" x="1169.62" y="723.621"/>
+    </frame>
+    <frame index="148" rejected="false">
+      <point name="bl" x="731.558" y="792.105"/>
+      <point name="tl" x="659.537" y="283.798"/>
+      <point name="tr" x="1035.79" y="236.263"/>
+      <point name="br" x="1171.44" y="717.054"/>
+    </frame>
+    <frame index="149" rejected="false">
+      <point name="bl" x="730.885" y="789.88"/>
+      <point name="tl" x="657.879" y="281.781"/>
+      <point name="tr" x="1034.75" y="234.216"/>
+      <point name="br" x="1171.25" y="714.362"/>
+    </frame>
+    <frame index="150" rejected="false">
+      <point name="bl" x="729.662" y="787.184"/>
+      <point name="tl" x="654.352" y="277.818"/>
+      <point name="tr" x="1031.61" y="228.893"/>
+      <point name="br" x="1170.49" y="710.282"/>
+    </frame>
+    <frame index="151" rejected="false">
+      <point name="bl" x="732.14" y="786.38"/>
+      <point name="tl" x="654.851" y="277.047"/>
+      <point name="tr" x="1032.49" y="228.013"/>
+      <point name="br" x="1172.43" y="709.544"/>
+    </frame>
+    <frame index="152" rejected="false">
+      <point name="bl" x="733.69" y="789.589"/>
+      <point name="tl" x="657.547" y="279.795"/>
+      <point name="tr" x="1034.79" y="230.17"/>
+      <point name="br" x="1174.4" y="711.522"/>
+    </frame>
+    <frame index="153" rejected="false">
+      <point name="bl" x="733.86" y="793.446"/>
+      <point name="tl" x="655.82" y="282.074"/>
+      <point name="tr" x="1032.76" y="231.686"/>
+      <point name="br" x="1173.98" y="715.117"/>
+    </frame>
+    <frame index="154" rejected="false">
+      <point name="bl" x="741.48" y="802.436"/>
+      <point name="tl" x="661.13" y="293.328"/>
+      <point name="tr" x="1037.82" y="241.985"/>
+      <point name="br" x="1181.96" y="723.494"/>
+    </frame>
+    <frame index="155" rejected="false">
+      <point name="bl" x="744.421" y="802.907"/>
+      <point name="tl" x="665.733" y="292.336"/>
+      <point name="tr" x="1042.14" y="241.624"/>
+      <point name="br" x="1185.83" y="723.881"/>
+    </frame>
+    <frame index="156" rejected="false">
+      <point name="bl" x="744.132" y="812.392"/>
+      <point name="tl" x="665.718" y="301.161"/>
+      <point name="tr" x="1042.82" y="249.861"/>
+      <point name="br" x="1187.2" y="732.617"/>
+    </frame>
+    <frame index="157" rejected="false">
+      <point name="bl" x="741.083" y="811.757"/>
+      <point name="tl" x="664.517" y="298.469"/>
+      <point name="tr" x="1042.5" y="246.987"/>
+      <point name="br" x="1185.4" y="731.289"/>
+    </frame>
+    <frame index="158" rejected="false">
+      <point name="bl" x="733.317" y="820.456"/>
+      <point name="tl" x="654.403" y="302.316"/>
+      <point name="tr" x="1034.85" y="250.363"/>
+      <point name="br" x="1180.36" y="738.559"/>
+    </frame>
+    <frame index="159" rejected="false">
+      <point name="bl" x="731.056" y="822.165"/>
+      <point name="tl" x="652.305" y="303.982"/>
+      <point name="tr" x="1032.88" y="252.188"/>
+      <point name="br" x="1179.59" y="740.172"/>
+    </frame>
+    <frame index="160" rejected="false">
+      <point name="bl" x="730.658" y="823.976"/>
+      <point name="tl" x="650.874" y="303.65"/>
+      <point name="tr" x="1033.29" y="252.176"/>
+      <point name="br" x="1180.45" y="741.984"/>
+    </frame>
+    <frame index="161" rejected="false">
+      <point name="bl" x="728.935" y="832.179"/>
+      <point name="tl" x="649.955" y="307.327"/>
+      <point name="tr" x="1034.36" y="255.539"/>
+      <point name="br" x="1181.71" y="749.738"/>
+    </frame>
+    <frame index="162" rejected="false">
+      <point name="bl" x="726.395" y="833.525"/>
+      <point name="tl" x="649.73" y="308.42"/>
+      <point name="tr" x="1035.69" y="257.933"/>
+      <point name="br" x="1181.6" y="752.292"/>
+    </frame>
+    <frame index="163" rejected="false">
+      <point name="bl" x="723.038" y="832.13"/>
+      <point name="tl" x="645.964" y="304.762"/>
+      <point name="tr" x="1033.17" y="254.117"/>
+      <point name="br" x="1179.98" y="750.673"/>
+    </frame>
+    <frame index="164" rejected="false">
+      <point name="bl" x="721.231" y="831.916"/>
+      <point name="tl" x="643.969" y="303.782"/>
+      <point name="tr" x="1031.19" y="253.129"/>
+      <point name="br" x="1178.65" y="750.358"/>
+    </frame>
+    <frame index="165" rejected="false">
+      <point name="bl" x="717.188" y="829.894"/>
+      <point name="tl" x="641.067" y="299.399"/>
+      <point name="tr" x="1030.27" y="249.129"/>
+      <point name="br" x="1176.61" y="748.782"/>
+    </frame>
+    <frame index="166" rejected="false">
+      <point name="bl" x="717.679" y="828.911"/>
+      <point name="tl" x="641.293" y="298.508"/>
+      <point name="tr" x="1031.19" y="248.821"/>
+      <point name="br" x="1177.64" y="747.961"/>
+    </frame>
+    <frame index="167" rejected="false">
+      <point name="bl" x="717.362" y="828.745"/>
+      <point name="tl" x="642.255" y="296.848"/>
+      <point name="tr" x="1033.51" y="247.002"/>
+      <point name="br" x="1178.72" y="747.679"/>
+    </frame>
+    <frame index="168" rejected="false">
+      <point name="bl" x="714.914" y="829.563"/>
+      <point name="tl" x="640.25" y="296.904"/>
+      <point name="tr" x="1032.2" y="247.033"/>
+      <point name="br" x="1177.44" y="748.405"/>
+    </frame>
+    <frame index="169" rejected="false">
+      <point name="bl" x="713.898" y="831.449"/>
+      <point name="tl" x="639.243" y="298.038"/>
+      <point name="tr" x="1031.19" y="248.104"/>
+      <point name="br" x="1176.43" y="750.222"/>
+    </frame>
+    <frame index="170" rejected="false">
+      <point name="bl" x="712.327" y="831.356"/>
+      <point name="tl" x="638.892" y="298.668"/>
+      <point name="tr" x="1030.39" y="248.909"/>
+      <point name="br" x="1175.31" y="750.131"/>
+    </frame>
+    <frame index="171" rejected="false">
+      <point name="bl" x="708.389" y="831.6"/>
+      <point name="tl" x="635.012" y="298.059"/>
+      <point name="tr" x="1027.12" y="248.788"/>
+      <point name="br" x="1171.51" y="750.97"/>
+    </frame>
+    <frame index="172" rejected="false">
+      <point name="bl" x="706.6" y="831.5"/>
+      <point name="tl" x="633.026" y="297.945"/>
+      <point name="tr" x="1025.15" y="248.729"/>
+      <point name="br" x="1170.19" y="750.837"/>
+    </frame>
+    <frame index="173" rejected="false">
+      <point name="bl" x="705.335" y="830.076"/>
+      <point name="tl" x="632.807" y="297.833"/>
+      <point name="tr" x="1024.92" y="248.705"/>
+      <point name="br" x="1168.59" y="750.055"/>
+    </frame>
+    <frame index="174" rejected="false">
+      <point name="bl" x="705.262" y="830.199"/>
+      <point name="tl" x="632.146" y="297.239"/>
+      <point name="tr" x="1025.38" y="247.919"/>
+      <point name="br" x="1168.75" y="750.187"/>
+    </frame>
+    <frame index="175" rejected="false">
+      <point name="bl" x="709.93" y="829.527"/>
+      <point name="tl" x="636.001" y="298.58"/>
+      <point name="tr" x="1027.93" y="249.607"/>
+      <point name="br" x="1173.11" y="750.108"/>
+    </frame>
+    <frame index="176" rejected="false">
+      <point name="bl" x="715.488" y="825.849"/>
+      <point name="tl" x="641.701" y="296.179"/>
+      <point name="tr" x="1032.36" y="247.432"/>
+      <point name="br" x="1177.95" y="746.988"/>
+    </frame>
+  </segmentation_results>
+  <object_shape width="2100" height="2970"/>
+</ground_truth>

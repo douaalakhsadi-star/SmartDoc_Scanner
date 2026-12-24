@@ -1,0 +1,29 @@
+Ground truth for sample inputs
+==============================
+
+This directory contains the ground truth for the input samples.
+For each input sample (video file) named ${DOC}.avi, the associated ground 
+truth file is ${DOC}.gt.xml.
+The first file "datasheet001.gt.xml" contains comments about the format
+used.
+
+
+NOTE
+	Those files have 2 DIFFERENCES with the expected output.
+
+	1/ The document tag is "<ground_truth ...>" while the expected document tag for
+	   segmentation results is "<seg_result ...>"
+
+	2/ They have an additional line before the document end
+	"""
+	  <object_shape width="2100" height="2970"/>
+	"""
+	which indicates the original document size, in mm.
+	This line is used for result evaluation and can safely be ignored. 
+	It should not be added to output results.
+
+
+
+Thanks for your attention!
+
+-- The organizers

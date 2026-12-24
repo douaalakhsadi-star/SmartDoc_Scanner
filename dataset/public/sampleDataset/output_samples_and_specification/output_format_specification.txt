@@ -1,0 +1,199 @@
+Output format specification for ICDAR 2015 SmartDC contest
+==========================================================
+
+Participants will have to process files in the test set, and produce for each 
+of those files an associated result file.
+
+The input structure of the test set has the following structure:
+    test/
+    ├── background01
+    │   ├── datasheet001.avi
+    │   ├── datasheet002.avi
+    │   ├── datasheet003.avi
+    │   ├── datasheet004.avi
+    │   ├── datasheet005.avi
+    │   ├── letter001.avi
+    │   ├── letter002.avi
+    │   ├── letter003.avi
+    │   ├── letter004.avi
+    │   ├── letter005.avi
+    │   ├── magazine001.avi
+    │   ├── magazine002.avi
+    │   ├── magazine003.avi
+    │   ├── magazine004.avi
+    │   ├── magazine005.avi
+    │   ├── paper001.avi
+    │   ├── paper002.avi
+    │   ├── paper003.avi
+    │   ├── paper004.avi
+    │   ├── paper005.avi
+    │   ├── patent001.avi
+    │   ├── patent002.avi
+    │   ├── patent003.avi
+    │   ├── patent004.avi
+    │   ├── patent005.avi
+    │   ├── tax001.avi
+    │   ├── tax002.avi
+    │   ├── tax003.avi
+    │   ├── tax004.avi
+    │   └── tax005.avi
+    ├── background02
+    │   ├── datasheet001.avi
+    │   ...
+    │   └── tax005.avi
+    ├── background03
+    │   ...
+    ├── background04
+    │   ...
+    └── background05
+        ...
+        └── tax005.avi
+
+It contains 5 directories, and 150 video files (AVI container, XVID codec, no audio).
+
+The output structure must have the same structure, ie:
+    ${participantid}-${methodid}/
+    ├── background01
+    │   ├── datasheet001.segresult.xml
+    │   ├── datasheet002.segresult.xml
+    │   ├── datasheet003.segresult.xml
+    │   ├── datasheet004.segresult.xml
+    │   ├── datasheet005.segresult.xml
+    │   ├── letter001.segresult.xml
+    │   ├── letter002.segresult.xml
+    │   ├── letter003.segresult.xml
+    │   ├── letter004.segresult.xml
+    │   ├── letter005.segresult.xml
+    │   ├── magazine001.segresult.xml
+    │   ├── magazine002.segresult.xml
+    │   ├── magazine003.segresult.xml
+    │   ├── magazine004.segresult.xml
+    │   ├── magazine005.segresult.xml
+    │   ├── paper001.segresult.xml
+    │   ├── paper002.segresult.xml
+    │   ├── paper003.segresult.xml
+    │   ├── paper004.segresult.xml
+    │   ├── paper005.segresult.xml
+    │   ├── patent001.segresult.xml
+    │   ├── patent002.segresult.xml
+    │   ├── patent003.segresult.xml
+    │   ├── patent004.segresult.xml
+    │   ├── patent005.segresult.xml
+    │   ├── tax001.segresult.xml
+    │   ├── tax002.segresult.xml
+    │   ├── tax003.segresult.xml
+    │   ├── tax004.segresult.xml
+    │   └── tax005.segresult.xml
+    ├── background02
+    │   ├── datasheet001.segresult.xml
+    │   ...
+    │   └── tax005.segresult.xml
+    ├── background03
+    │   ...
+    ├── background04
+    │   ...
+    └── background05
+        ...
+        └── tax005.segresult.xml
+
+Where ${participantid} is an ASCII string without space referring to the 
+participant and ${methodid} is an ASCII string without space referring to the 
+method used (multiple methods may be proposed).
+
+Those files, and only those files, must be added to a Zip archive
+(http://en.wikipedia.org/wiki/Zip_%28file_format%29) and sent to the organizers
+according to the procedure indicated on the competition website.
+The content of the Zip file must have the same structure as the output files.
+
+Result files must be in XML format and comply with the following specifications
+(samples are provided under the folder "01-utils/output_sample/"). 
+Triple quotes (""") symbolize code excerpts and must not be included.
+All tags and attributes are mandatory, except when explicitly stated.
+The first file ("datasheet001.segresult.xml") contains comments and hints.
+
+1/ First line (XML header) must be:
+"""
+<?xml version='1.0' encoding='utf-8'?>
+"""
+
+2/ Second line (format tag and generation time) must be:
+"""
+<seg_result version="0.2" generated="$timestamp">
+"""
+where `$timestamp` is a string representing the date and time of generation of
+the file. The format of this string should comply with one of the standard ISO
+formats. Using Python, you can generate such string with 
+`datetime.datetime.now().isoformat()`.
+
+3/ Third line (software description) must be:
+"""
+  <software_used name="$software_name" version="$software_name"/>
+"""
+where:
+- `$software_name` is a UTF-8 string describing the software
+- `$software_version` is a UTF-8 string denoting the software version
+Those attributes must be present and should not be left blank.
+
+4/ Fourth line (source file) must be:
+"""
+  <source_sample_file>$path</source_sample_file>
+"""
+where `$path` is a path to the input file. It should be relative to dataset 
+root.
+
+5/ Fifth line (frame results start) must be:
+"""
+  <segmentation_results>
+"""
+
+6/ Following lines must be formed of blocks indicating the coordinates of 
+the object found in each frame, or indicate a reject if it cannot be found.
+For each frame, a block should be generated.
+If the object cannot be found in the current frame, the block must be:
+"""
+    <frame index="$frame_index" rejected="true"/>
+"""
+where `$frame_index` is the index of the frame, starting at 1.
+
+If the object is found in the frame, the block must be:
+"""
+    <frame index="$frame_index" rejected="false">
+      <point name="bl" x="$blx" y="bly"/>
+      <point name="tl" x="$tlx" y="tly"/>
+      <point name="tr" x="$trx" y="try"/>
+      <point name="br" x="$brx" y="bry"/>
+    </frame>
+"""
+where:
+- `$frame_index` is the index of the frame, starting at 1.
+- `$blx` and `$bly` are the coordinates of the bottom left  point of the object
+- `$tlx` and `$tly` are the coordinates of the top    left  point of the object
+- `$trx` and `$try` are the coordinates of the top    right point of the object
+- `$brx` and `$bry` are the coordinates of the bottom right point of the object
+
+The coordinates can be floating point numbers, provided the decimal separator
+used is the dot ('.').
+Coordinates are expressed in the frame (image) coordinate system:
+- origin (0,0) is at the upper left corner of the frame
+- x values are increasing toward the right of the image
+- y values are increasing toward the bottom of the image
+- this is consistent with OpenCV and Numpy image matrix coordinate system.
+
+7/ Last-1 line (frame results end) must be:
+"""
+  </segmentation_results>
+"""
+
+8/ Last line (document end) must be:
+"""
+</seg_result>
+"""
+
+Complying with those requirements will enable a quick and reliable evaluation of 
+participants' results by the organizers. Feel free to contact them for further
+information regarding the expected outputs.
+
+
+Thank you for participating, and happy coding!
+
+-- The organizers

@@ -1,0 +1,37 @@
+Train Kit for SmartDoc - Challenge 1
+====================================
+
+	Dear participants,
+
+In those directories, you will find some material which should help you 
+understand the task definition of challenge 1 (detect and segment page objects
+from preview video frames), and get started quickly.
+
+Here is the content of the train kit:
+
+input_sample/
+	Sample inputs (video files), organized in the same way as the future test 
+	set.
+
+input_sample_groundtruth/
+	Ground truth for the input samples provided in previous directory.
+
+output_samples_and_specification/
+	Examples of the output format expected (slightly different from ground 
+	truth format), along with detailed explanations about its specification.
+
+program_example/
+	A simple Python program which can be used as a quick starting point for
+	prototyping: it contains everything from frame processing to output 
+	generation and even a naive implementation of a segmentation method.
+
+
+Feel free to ask us more information about the content of this packages.
+Please also note that we encourage you to try your methods on your own data,
+why not using a webcam as an input, as it will give you a better feeling
+about the real performance of your solution.
+
+
+Thank you for participating,
+
+-- The organizers
